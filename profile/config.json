@@ -1,0 +1,99 @@
+{
+  "username": "Shadowblue3",
+  "name": "Shadow",
+  "fullName": "Saptarshi Bhunia",
+  "role": "Full-stack developer exploring graph-based recommendations and AI-powered applications",
+  "location": "Kolkata, India",
+  "photo": "profile/avatar.png",
+  "accent": "red",
+  "about": [
+    {
+      "message": "Building a multi-behavior game recommendation engine with GNNs",
+      "date": "now"
+    },
+    {
+      "message": "Learning PyTorch Geometric, FastAPI and practical ML systems",
+      "date": "this week"
+    },
+    {
+      "message": "Refined full-stack projects with React, Node.js and MongoDB",
+      "date": "last month"
+    },
+    {
+      "message": "Started building software and exploring computer science",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "react",
+    "javascript",
+    "nodejs",
+    "express",
+    "mongodb",
+    "python",
+    "fastapi",
+    "pytorch",
+    "pandas",
+    "numpy",
+    "scikitlearn",
+    "java",
+    "cplusplus",
+    "git",
+    "docker",
+    "postgresql"
+  ],
+  "projects": [
+    {
+      "name": "Game Recommendation Engine",
+      "url": "https://github.com/Final-year-project-orga/Recommendation-Engine-using-GNN",
+      "description": "A multi-behavior game recommendation system exploring graph neural networks and personalized ranking.",
+      "language": "Python",
+      "tags": [
+        "GNN",
+        "LightGCN",
+        "Recommender"
+      ]
+    },
+    {
+      "name": "AskDB",
+      "url": "https://github.com/Shadowblue3?tab=repositories",
+      "description": "A modular Python toolkit that turns natural-language questions into validated SQL queries.",
+      "language": "Python",
+      "tags": [
+        "Text-to-SQL",
+        "SQLGlot",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "creAItr",
+      "url": "https://github.com/Shadowblue3?tab=repositories",
+      "description": "An AI-assisted content creation platform built with a React frontend and Flask backend.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Flask",
+        "AWS S3"
+      ]
+    },
+    {
+      "name": "Ping",
+      "url": "https://github.com/Shadowblue3?tab=repositories",
+      "description": "A real-time chat application exploring full-stack messaging and live communication.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "Socket.IO",
+        "MongoDB"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/mr.otakuedits/",
+    "github": "https://github.com/Shadowblue3",
+    "linkedin": "https://www.linkedin.com/in/saptarshi-bhunia-837662300/",
+    "email": "saptarshibhunia5@gmail.com"
+  },
+  "portfolio": "https://portfolio-website-self-eta.vercel.app/",
+  "since": "2024"
+}

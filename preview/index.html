@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shadowblue — animated profile cards preview</title>
+<style>
+:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;padding:28px;background:#f3e9e3;color:#1e0b0c;font:14px/1.5 ui-monospace,monospace}.top{max-width:1012px;margin:0 auto 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}.top h1{font-size:18px;margin:0}.controls{display:flex;gap:8px}button{border:1px solid #d8bdb5;background:#fff5ef;color:#1e0b0c;border-radius:9px;padding:8px 12px;cursor:pointer;font:inherit}.wrap{max-width:1012px;margin:auto}.card{margin:0 0 14px}.card img{display:block;width:100%;height:auto;border-radius:12px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair .card{min-width:0}.project-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.links{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.dark{background:#090607;color:#fbf3ec}.dark button{background:#1d1011;color:#fbf3ec;border-color:#45292b}.dark .card img{filter:none}@media(max-width:700px){body{padding:12px}.pair,.project-pair{grid-template-columns:1fr}.links{grid-template-columns:1fr 1fr}.top{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="top"><h1>SHADOWBLUE / PROFILE CARDS — PREVIEW</h1><div class="controls"><button id="light">Light</button><button id="dark">Dark</button></div></header>
+<main class="wrap" id="preview">
+<div class="card"><img data-card="01-header" alt="Header card"></div>
+<div class="card"><img data-card="02-about" alt="About card"></div>
+<div class="card"><img data-card="03-stack" alt="Stack card"></div>
+<div class="pair"><div class="card"><img data-card="04-stats" alt="Stats card"></div><div class="card"><img data-card="05-languages" alt="Languages card"></div></div>
+<div class="card"><img data-card="06-streak" alt="Streak card"></div>
+<div class="card"><img data-card="07-projects-heading" alt="Projects heading"></div>
+<div class="project-pair"><div class="card"><img data-card="08-project-1" alt="Project one"></div><div class="card"><img data-card="08-project-2" alt="Project two"></div><div class="card"><img data-card="08-project-3" alt="Project three"></div><div class="card"><img data-card="08-project-4" alt="Project four"></div></div>
+<div class="links"><div class="card"><img data-card="13-link-instagram" alt="Instagram link"></div><div class="card"><img data-card="13-link-github" alt="GitHub link"></div><div class="card"><img data-card="13-link-linkedin" alt="LinkedIn link"></div><div class="card"><img data-card="13-link-email" alt="Email link"></div></div>
+<div class="card"><img data-card="12-footer" alt="Footer card"></div>
+</main>
+<script>
+const cards=[...document.querySelectorAll('[data-card]')];function theme(t){document.body.classList.toggle('dark',t==='dark');for(const img of cards)img.src=`../profile/cards/${img.dataset.card}-${t}.svg`}document.querySelector('#light').onclick=()=>theme('light');document.querySelector('#dark').onclick=()=>theme('dark');theme(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+</script>
+</body></html>
